@@ -412,7 +412,7 @@ export default function Home({ theme, toggleTheme, setTheme }) {
                                         {p.tags.map((t) => <span className="pf-tag" key={t}>{t}</span>)}
                                     </div>
                                     <div className="pf-project-footer">
-                                        {p.demo && <a href={p.demo} target="_blank" rel="noreferrer" className="pf-project-link">🔗 Live Demo</a>}
+                                        {p.live_link && <a href={p.live_link} target="_blank" rel="noreferrer" className="pf-project-link">🔗 Live Demo</a>}
                                         {p.code && <a href={p.code} target="_blank" rel="noreferrer" className="pf-project-link">⌨️ Source Code</a>}
                                     </div>
                                 </div>
